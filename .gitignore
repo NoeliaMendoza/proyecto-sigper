@@ -1,0 +1,31 @@
+# Dependencias y compilación Frontend (React / Vite)
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.local
+
+# Compilación Backend (Java / Spring Boot / Maven / Gradle)
+target/
+backend/target/
+build/
+backend/build/
+.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.class
+
+# Variables de entorno y secretos (OWASP A05)
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+
+# Editores y sistema operativo
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
